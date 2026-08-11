@@ -1,0 +1,6 @@
+{
+  "name": "#ONE SALON – BASAVANAGUDI",
+  "description": "Official website and appointment booking portal for #ONE SALON in Basavanagudi, Bengaluru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

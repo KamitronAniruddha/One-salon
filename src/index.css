@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Inter', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    background-color: #0A0A0A;
+    color: #F5F2ED;
+  }
+
+  h1, h2, h3, .font-serif-editorial, .font-serif, .serif {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Custom font utilities for Immersive UI luxury design */
+.serif, .font-editorial {
+  font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+}
+
+.sans, .font-sans-ui {
+  font-family: 'Inter', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+/* Accent gold colors & gradients from Immersive UI spec */
+.accent-gold {
+  color: #C5A059;
+}
+
+.bg-gold {
+  background-color: #C5A059;
+}
+
+.border-gold {
+  border-color: #C5A059;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hero-gradient {
+  background: linear-gradient(to right, #0A0A0A 30%, transparent 100%);
+}
+
+.hero-gradient-bottom {
+  background: linear-gradient(to top, #0A0A0A 20%, transparent 100%);
+}
+
+/* Rich metallic gold text gradient */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #F5E6CA 0%, #C5A059 50%, #9E7D3A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #D5B16A 0%, #C5A059 100%);
+}
+
+.border-gold-glow {
+  box-shadow: 0 0 20px rgba(197, 160, 89, 0.2);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A059;
+}
+
+/* Light mode overrides */
+.theme-light {
+  background-color: #FDFBF7;
+  color: #18181B;
+}
+
+.theme-light ::-webkit-scrollbar-track {
+  background: #FDFBF7;
+}
+
+.theme-light ::-webkit-scrollbar-thumb {
+  background: #D4D4D8;
+}
+
